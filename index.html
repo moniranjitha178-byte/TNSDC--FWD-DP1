@@ -1,0 +1,168 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Online Job Portal | AI Resume Builder</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <header>
+
+    <nav>
+
+      <h2 class="logo">Job<span>Portal</span></h2>
+
+      <ul>
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#features">Features</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- Hero Section -->
+
+  <section id="home" class="hero">
+
+    <h1>Hi, I'm <span>Monisha</span> 👋</h1>
+
+    <p>Creator of Online Job Portal with AI Resume Builder</p>
+
+    <button onclick="scrollToSection('features')">Explore Features</button>
+
+  </section>
+
+  <!-- About -->
+
+  <section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I am passionate about building modern, responsive, and interactive web applications.  
+
+      My Online Job Portal project helps job seekers connect with companies and also provides  
+
+      an AI-powered resume builder that generates professional resumes instantly.
+
+    </p>
+
+    <p><strong>Skills:</strong> HTML | CSS | JavaScript | React | PHP | MySQL | Git</p>
+
+  </section>
+
+  <!-- Features -->
+
+  <section id="features" class="projects">
+
+    <h2>Features</h2>
+
+    <div class="project-card">
+
+      <h3>Job Listings</h3>
+
+      <p>Browse jobs by category, skills, and location.</p>
+
+      <a href="#">View Feature</a>
+
+    </div>
+
+    <div class="project-card">
+
+      <h3>AI Resume Builder</h3>
+
+      <p>Generate resumes with AI by entering your details.</p>
+
+      <a href="#" onclick="openResumeBuilder()">Try Now</a>
+
+    </div>
+
+    <div class="project-card">
+
+      <h3>Company Profiles</h3>
+
+      <p>Explore companies, culture, and open job positions.</p>
+
+      <a href="#">View Feature</a>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="social-links">
+
+      <a href="mailto:moniranjitha@example.com">📧</a>
+
+      <a href="https://github.com/moniranjitha178-byte/TNSDC--FWD-DP1.git"target="_blank">🐙</a>
+
+      <a href="https://linkedin.com/in/moniranjitha" target="_blank">💼</a>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2025 Monisha</p>
+
+  </footer>
+
+  <!-- Resume Modal -->
+
+  <div id="resumeModal" class="modal">
+
+    <div class="modal-content">
+
+      <span class="close" onclick="closeResumeBuilder()">&times;</span>
+
+      <h2>AI Resume Builder</h2>
+
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <input type="text" id="skills" placeholder="Enter your skills">
+
+      <button onclick="generateResume()">Generate Resume</button>
+
+      <div id="resumeOutput"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+
